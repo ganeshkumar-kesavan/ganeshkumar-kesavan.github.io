@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ganeshkumar Kesavan – .NET Backend and AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Ganeshkumar Kesavan, a .NET backend engineer and product manager working on AI agents, authentication, search and reporting for a customer support SaaS product. Visitors read about his projects, experience and skills, and can email him or open his LinkedIn. Clean single-page résumé site with a light and dark theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f5f9; --surface:#ffffff; --ink:#14203a; --muted:#53607a; --line:#d3dbe8; --accent:#2b47d6; --accent-ink:#ffffff;
+  --display:"Bricolage Grotesque","Segoe UI",Helvetica,Arial,sans-serif;
+  --body:"Instrument Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1524; --surface:#161f33; --ink:#e8edf7; --muted:#9aa8c4; --line:#2a3752; --accent:#8da2ff; --accent-ink:#0e1524;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1524; --surface:#161f33; --ink:#e8edf7; --muted:#9aa8c4; --line:#2a3752; --accent:#8da2ff; --accent-ink:#0e1524;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+header.top{padding:1.5rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+header.top .mark{font-family:var(--display);font-weight:700;font-size:1.1rem}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:4rem 0 3.5rem}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,9vw,6rem);line-height:.98;letter-spacing:-.03em;margin:0 0 1.5rem}
+.hero .role{font-family:var(--display);font-weight:500;font-size:clamp(1.25rem,3vw,1.75rem);line-height:1.3;margin:0 0 1.25rem;max-width:36rem}
+.hero p.lead{color:var(--muted);max-width:40rem;margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:1.75rem;letter-spacing:-.01em;margin:0 0 1.75rem}
+.item{display:grid;grid-template-columns:13rem 1fr;gap:.5rem 2rem;padding:1.25rem 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item h3{font-family:var(--display);font-size:1.15rem;margin:0}
+.item .tag{color:var(--muted);font-size:.9rem;margin-top:.25rem}
+.item p{margin:0;max-width:40rem}
+.job{padding:0 0 1.5rem 1.5rem;border-left:2px solid var(--line);position:relative}
+.job::before{content:"";position:absolute;left:-.45rem;top:.4rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--accent)}
+.job h3{font-family:var(--display);font-size:1.15rem;margin:0}
+.job .when{color:var(--muted);font-size:.95rem;margin:.15rem 0 .35rem}
+.job p{margin:0;max-width:40rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.skills h3{font-family:var(--display);font-size:1rem;margin:0 0 .4rem}
+.skills p{margin:0;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.25rem 1.5rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.25rem}
+.box h3{font-family:var(--display);font-size:1.05rem;margin:0 0 .35rem}
+.box p{margin:0;color:var(--muted)}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:640px){
+  .item{grid-template-columns:1fr}
+  nav a{margin:0 1rem 0 0}
+  .hero{padding-top:2.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="mark">Ganeshkumar K</span>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Ganeshkumar Kesavan</h1>
+      <p class="role">I build the backend behind AI features, search and sign-in for a multi-tenant SaaS product.</p>
+      <p class="lead">Five years of .NET on Azure at Syncfusion, working on BoldDesk, a customer support platform. I started as a developer, led a team of four backend engineers, and now work as a product manager while still writing code with AI coding agents.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:ganeshkumar2412000@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://linkedin.com/in/ganeshkumar-kesavan" rel="noopener">View LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="work" aria-labelledby="work-h">
+      <h2 id="work-h">What I’ve built</h2>
+      <div class="item">
+        <div><h3>AI Agent Assignment</h3><div class="tag">Released August 2026</div></div>
+        <p>A rule-based framework that attaches Response, Background and Copilot agents to tickets when events and conditions match. It leaves human routing alone and never overwrites a manual assignment.</p>
+      </div>
+      <div class="item">
+        <div><h3>AI Trigger Orchestration</h3><div class="tag">Released August 2026</div></div>
+        <p>Runs an agent on ticket conditions and turns its structured JSON into actions such as categorization, priority, sentiment, summaries, tags and SLA risk detection.</p>
+      </div>
+      <div class="item">
+        <div><h3>Email AI Agent</h3><div class="tag">Azure OpenAI, Semantic Kernel</div></div>
+        <p>Drafts first replies to email tickets using a retrieval pipeline that crawls, chunks, embeds and indexes a customer’s own content.</p>
+      </div>
+      <div class="item">
+        <div><h3>Query builder for advanced search</h3><div class="tag">Reusable library</div></div>
+        <p>A library that lets people build search conditions and turns them into database queries, used for advanced ticket search. I also built the sorting, filtering, search and paging behind the ticket lists.</p>
+      </div>
+      <div class="item">
+        <div><h3>Rate-limiting library</h3><div class="tag">Product-wide library</div></div>
+        <p>Supported and maintained the rate-limiting library used across the product.</p>
+      </div>
+      <div class="item">
+        <div><h3>Dashboards and reports</h3><div class="tag">Live in production</div></div>
+        <p>Built dashboards and reports that customers use to track their support data.</p>
+      </div>
+      <div class="item">
+        <div><h3>Authentication platform</h3><div class="tag">Duende IdentityServer</div></div>
+        <p>Login, tokens and cookies, password recovery and two-factor authentication, built on OAuth2 and OpenID Connect.</p>
+      </div>
+      <div class="item">
+        <div><h3>Email and notifications</h3><div class="tag">Postmark, SES, Firebase</div></div>
+        <p>Inbound email into tickets through webhooks and IMAP, outbound delivery through Amazon SES and SMTP, bounce tracking with SNS, and real-time push notifications.</p>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience at Syncfusion</h2>
+      <div class="job">
+        <h3>Product Manager</h3>
+        <div class="when">January 2026 to present</div>
+        <p>Write specs for AI features and deliver them end to end with AI coding agents, working with design, QA and engineering.</p>
+      </div>
+      <div class="job">
+        <h3>Technical Team Lead</h3>
+        <div class="when">July 2024 to December 2025</div>
+        <p>Led four backend engineers: owned architecture, ran code and design reviews, mentored the team and ran Scrum.</p>
+      </div>
+      <div class="job">
+        <h3>Software Developer</h3>
+        <div class="when">December 2021 to June 2024</div>
+        <p>Built core services with .NET, Web API and Azure Functions on BoldDesk.</p>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <div class="skills">
+        <div><h3>Backend</h3><p>C#, .NET Core, ASP.NET MVC and Web API, Azure Functions, Entity Framework, LINQ, xUnit</p></div>
+        <div><h3>AI systems</h3><p>Azure OpenAI, Semantic Kernel, RAG, embeddings, AI agents, AI-assisted development</p></div>
+        <div><h3>Security</h3><p>Duende IdentityServer, OAuth2, OpenID Connect, token and cookie authentication, 2FA</p></div>
+        <div><h3>Cloud and messaging</h3><p>Azure, AWS SES and SNS, Firebase Cloud Messaging, Postmark, SMTP, IMAP</p></div>
+        <div><h3>Data</h3><p>PostgreSQL, SQL Server, Azure Cosmos DB, MongoDB</p></div>
+        <div><h3>Practices</h3><p>Git, Docker, CI/CD, Jenkins, Agile and Scrum, Jira, Azure DevOps, JavaScript and TypeScript</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="edu-h">
+      <h2 id="edu-h">Education and awards</h2>
+      <div class="two">
+        <div class="box"><h3>B.E. in Electronics and Communication</h3><p>University College of Engineering Ramanathapuram, 2017 to 2021</p></div>
+        <div class="box"><h3>Certificate of Excellence</h3><p>Syncfusion, 2024, 2025 and 2026, for contribution to the success of BoldDesk</p></div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Get in touch</h2>
+      <p>Based in Chennai, India. The best way to reach me is email.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:ganeshkumar2412000@gmail.com">ganeshkumar2412000@gmail.com</a>
+        <a class="btn ghost" href="https://linkedin.com/in/ganeshkumar-kesavan" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ganeshkumar Kesavan</footer>
+</div>
+</body>
+</html>
